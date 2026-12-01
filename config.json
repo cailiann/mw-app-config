@@ -1,7 +1,8 @@
 {
     "version":  "0.9.9",
-    "download_url":  "https://github.com/cailiann/mw-app-config/releases/download/v0.9.9/mw-app_0.9.9_win64.zip",
+    "download_url":  "https://gh-proxy.com/https://github.com/cailiann/mw-app-config/releases/download/v0.9.9/mw-app_0.9.9_win64.zip",
     "notes":  "安装包体积减半；修复错题裁剪与页序",
     "notice":  "",
-    "min_version":  ""
+    "min_version":  "",
+    "download_url_github":  "https://github.com/cailiann/mw-app-config/releases/download/v0.9.9/mw-app_0.9.9_win64.zip"
 }
