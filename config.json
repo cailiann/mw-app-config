@@ -1,7 +1,7 @@
 {
     "version":  "0.9.10",
-    "download_url":  "https://gh-proxy.com/https://github.com/cailiann/mw-app-config/releases/download/v0.9.10/mw-app_0.9.10_win64.zip",
-    "notes":  "修复国内网络下检查不到更新",
+    "download_url":  "https://github.com/cailiann/mw-app-config/releases/download/v0.9.10/mw-app_0.9.10_win64.zip",
+    "notes":  "修复国内网络下检查不到更新；安装包请用 U 盘/微信传（墙内直连暂不可用）",
     "notice":  "",
     "min_version":  "",
     "download_url_github":  "https://github.com/cailiann/mw-app-config/releases/download/v0.9.10/mw-app_0.9.10_win64.zip"
